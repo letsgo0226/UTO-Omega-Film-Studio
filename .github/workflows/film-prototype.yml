@@ -1,0 +1,24 @@
+name: Film prototype
+on:
+  pull_request:
+    paths:
+      - 'film/**'
+      - '.github/workflows/film-prototype.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y blender ffmpeg
+      - run: mkdir -p /tmp/film-frames && blender -b -t 2 --python-exit-code 1 --python film/render.py
+      - run: ffmpeg -y -framerate 24 -i /tmp/film-frames/frame_%04d.png -c:v libx264 -pix_fmt yuv420p prototype.mp4
+      - run: ffprobe -v error -show_streams prototype.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: film-prototype
+          path: prototype.mp4
+          retention-days: 3
