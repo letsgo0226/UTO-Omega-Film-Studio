@@ -1,0 +1,11 @@
+test_domain_reskin (__main__.Test.test_domain_reskin) ... ok
+test_duplicate_identity (__main__.Test.test_duplicate_identity) ... ok
+test_false_film_acceptance (__main__.Test.test_false_film_acceptance) ... ok
+test_hole_in_timeline (__main__.Test.test_hole_in_timeline) ... ok
+test_missing_cost (__main__.Test.test_missing_cost) ... ok
+test_registry (__main__.Test.test_registry) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
