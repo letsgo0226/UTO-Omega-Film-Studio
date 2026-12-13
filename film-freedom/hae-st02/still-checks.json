@@ -1,0 +1,38 @@
+{
+  "hae-3840-1-52.png": {
+    "sized": [
+      3840,
+      2160
+    ],
+    "reference": "conventional Lanczos enlargement of native 1080p using same scene/time",
+    "mean_abs_rgb_difference": [
+      0.4535783179012346,
+      0.45932484567901233,
+      0.354804084683642
+    ]
+  },
+  "hae-3840-2-133.png": {
+    "sized": [
+      3840,
+      2160
+    ],
+    "reference": "conventional Lanczos enlargement of native 1080p using same scene/time",
+    "mean_abs_rgb_difference": [
+      0.4569360050154321,
+      0.4245900848765432,
+      0.35436258198302467
+    ]
+  },
+  "hae-3840-3-132.png": {
+    "sized": [
+      3840,
+      2160
+    ],
+    "reference": "conventional Lanczos enlargement of native 1080p using same scene/time",
+    "mean_abs_rgb_difference": [
+      0.4234918740354938,
+      0.3857940297067901,
+      0.28730854552469137
+    ]
+  }
+}

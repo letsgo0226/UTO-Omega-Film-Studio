@@ -1,0 +1,45 @@
+{
+  "level": "HAE-ST02 1080p source rerender; animation pilot",
+  "bytes": 1910051,
+  "sha256": "b940fd7de89dd41af23a2189cbab8524946a8815293bfdfe01572bf8bb41df9c",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_frames": 720,
+  "video_seconds": 24,
+  "english_voice_cues": 4,
+  "subtitles": [
+    "zho",
+    "eng"
+  ],
+  "cut_difference": [
+    8.62,
+    11.506,
+    21.462
+  ],
+  "movement_difference": [
+    2.925,
+    5.285,
+    1.082,
+    2.785
+  ],
+  "voice_window_ratio": [
+    8.45,
+    6.57,
+    7.24,
+    6.63
+  ],
+  "cache_hits": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "render_seconds_per_shot": [
+    0.075,
+    0.08,
+    4.668,
+    0.068
+  ]
+}
