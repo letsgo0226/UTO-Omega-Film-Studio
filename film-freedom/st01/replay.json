@@ -1,0 +1,45 @@
+{
+  "level": "24-s prototype, not feature acceptance",
+  "bytes": 4622624,
+  "sha256": "9bd30b248b1f3f68733d58dd94943938cdf16532ce3d363900027e6fce352f12",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_frames": 576,
+  "video_seconds": 24,
+  "english_voice_cues": 4,
+  "subtitles": [
+    "zho",
+    "eng"
+  ],
+  "cut_difference": [
+    5.059,
+    6.751,
+    20.391
+  ],
+  "movement_difference": [
+    1.715,
+    0.102,
+    1.302,
+    1.879
+  ],
+  "voice_window_ratio": [
+    7.17,
+    5.87,
+    6.51,
+    6.57
+  ],
+  "cache_hits": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "render_seconds_per_shot": [
+    0.069,
+    0.072,
+    0.086,
+    0.066
+  ]
+}

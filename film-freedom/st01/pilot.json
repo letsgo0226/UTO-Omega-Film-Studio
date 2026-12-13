@@ -1,0 +1,13 @@
+{
+  "title_zh": "替光留一道縫",
+  "title_en": "A Slit for the Light",
+  "version": "ST01-pilot",
+  "fps": 24,
+  "resolution": [1920, 1080],
+  "shots": [
+    {"id":"approach","seconds":6,"voice":"slt","cue":[1.3,4.5],"en":"Can you turn the lamp away?","zh":"可以把燈轉開嗎？"},
+    {"id":"glare","seconds":6,"voice":"awb","cue":[1.0,4.5],"en":"Then how will you find the step?","zh":"那妳怎麼看見階梯？"},
+    {"id":"turn","seconds":6,"voice":"slt","cue":[1.1,4.6],"en":"The step, not my eyes.","zh":"照階梯，不要照我的眼睛。"},
+    {"id":"cross","seconds":6,"voice":"awb","cue":[2.4,5.3],"en":"Here. Go when you are ready.","zh":"這裡。等妳準備好了再走。"}
+  ]
+}
