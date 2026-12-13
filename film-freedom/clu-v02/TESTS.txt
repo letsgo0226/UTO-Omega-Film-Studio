@@ -1,0 +1,13 @@
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_false_metric (__main__.Tests.test_false_metric) ... ok
+test_false_ready (__main__.Tests.test_false_ready) ... ok
+test_first (__main__.Tests.test_first) ... ok
+test_formula_bounds (__main__.Tests.test_formula_bounds) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+test_reproducible (__main__.Tests.test_reproducible) ... ok
+test_titles (__main__.Tests.test_titles) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

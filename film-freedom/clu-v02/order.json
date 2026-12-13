@@ -1,0 +1,52 @@
+{
+  "active": [
+    "clu-001"
+  ],
+  "provisional_ranking": [
+    {
+      "id": "clu-006",
+      "title": "《最後一個機器人的花園》",
+      "editorial_points_x5": 500
+    },
+    {
+      "id": "clu-011",
+      "title": "《把影子還給山》",
+      "editorial_points_x5": 445
+    },
+    {
+      "id": "clu-005",
+      "title": "《無限圖書館》",
+      "editorial_points_x5": 435
+    },
+    {
+      "id": "clu-012",
+      "title": "《最後一張空地圖》",
+      "editorial_points_x5": 435
+    },
+    {
+      "id": "clu-007",
+      "title": "《時間修理師》",
+      "editorial_points_x5": 425
+    },
+    {
+      "id": "clu-004",
+      "title": "《海豚與宇宙的秘密》",
+      "editorial_points_x5": 410
+    },
+    {
+      "id": "clu-010",
+      "title": "《宇宙最後的一顆種子》",
+      "editorial_points_x5": 380
+    },
+    {
+      "id": "clu-008",
+      "title": "《上帝之鏡》",
+      "editorial_points_x5": 370
+    },
+    {
+      "id": "clu-009",
+      "title": "《當地球成為天堂》",
+      "editorial_points_x5": 345
+    }
+  ]
+}
