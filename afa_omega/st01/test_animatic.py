@@ -1,4 +1,3 @@
-"""Local bounded unit tests. Run: python3 -I -m unittest discover -s afa_omega/st01 -p 'test_*.py' """
 import hashlib
 import tempfile
 import unittest
