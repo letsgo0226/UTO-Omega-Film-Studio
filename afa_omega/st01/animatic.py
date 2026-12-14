@@ -40,11 +40,9 @@ def render(frame: int) -> Image.Image:
     t = (frame % 36) / 35
     im = Image.new("RGB", SIZE, PALETTE["sky"])
     pen = ImageDraw.Draw(im)
-    # A modest painted horizon; emphasis on composition and legibility, not detail.
     for y in range(85, h):
         k = (y - 85) / (h - 85)
         pen.line((0, y, w, y), fill=(14 + int(14*k), 42 + int(46*k), 76 + int(38*k)))
-    # Distant land and moving tide; the water line carries the visual story.
     pen.polygon([(0, 140), (65, 105), (140, 128), (205, 110), (280, 133), (365, 105), (480, 138), (480, 165), (0, 165)], fill=(17, 48, 81))
     tide = [205, 208, 224, 180][idx]
     if idx == 3:
@@ -53,7 +51,6 @@ def render(frame: int) -> Image.Image:
     for j in range(3):
         x = int(22 + j*166 + 18*math.sin((frame+j*17)*0.06))
         pen.arc((x, tide+8+j*8, x+104, tide+18+j*8), 185, 355, fill=(70, 161, 174), width=2)
-    # Original blue ocean spirit's facial expression and travel is tied to shot timing.
     x = 125 + (int(62*smooth(t)) if idx==2 else int(20*math.sin(t*math.pi)))
     y = 169 - (int(9*math.sin(t*math.pi)) if idx in (1,2) else 0)
     pen.ellipse((x-48, y-24, x+48, y+24), fill=PALETTE["spirit"])
@@ -63,7 +60,6 @@ def render(frame: int) -> Image.Image:
         pen.arc((x+12,y-2,x+30,y+13), 10, 140, fill=(5,24,42), width=2)
     else:
         pen.line((x+16,y+10,x+25,y+11), fill=(5,24,42), width=2)
-    # The seed's location and light respond to the character's choice.
     sx, sy = 346, 183
     glow = 8
     if idx==1:glow = int(7+9*smooth(t))
@@ -74,7 +70,6 @@ def render(frame: int) -> Image.Image:
     if idx>=2:
         flow = smooth(t)
         pen.arc((x+40, y-12, 340, 220), 10, 155, fill=(131,227,215), width=max(2,int(2+4*flow)))
-    # Four distinct shots, with limited placement markers for editorial review.
     pen.rectangle((8,8,140,25), fill=(9,25,46))
     pen.text((13,11), f"SHOT {idx+1}/4   {frame/FPS:04.1f}s", fill=PALETTE["white"])
     return im
