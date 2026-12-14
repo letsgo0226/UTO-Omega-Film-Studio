@@ -1,0 +1,40 @@
+{
+  "id": "AFA-OMEGA-ST00",
+  "version": "0.1",
+  "status": "research-spec-only",
+  "weights": {
+    "story_emotion": 20,
+    "originality_philosophy": 15,
+    "art_direction": 15,
+    "character_animation": 15,
+    "cinematography_lighting": 10,
+    "sound_music_dialogue": 10,
+    "editing_pacing": 10,
+    "technical_completeness": 5
+  },
+  "stages": [
+    "ST00-spec",
+    "ST01-animatic",
+    "ST02-proof-of-craft",
+    "ST03-short-film",
+    "ST04-independent-review",
+    "STΩ-long-form-research"
+  ],
+  "hard_gates": [
+    "no_publication_without_authorization",
+    "no_paid_usage_without_authorization",
+    "no_merge_without_review",
+    "no_award_quality_claim_without_independent_evidence",
+    "no_fabricated_artifacts",
+    "no_festival_claim_without_current_rules"
+  ],
+  "pilot": {
+    "working_title": "The Tide and the Luminous Seed",
+    "duration_goal_seconds": [
+      30,
+      60
+    ],
+    "format_goal": "1080p, subject to capacity",
+    "creative_approval_required": true
+  }
+}
