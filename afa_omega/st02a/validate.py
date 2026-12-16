@@ -160,6 +160,5 @@ def main() -> int:
     print(json.dumps({"ok": True, **result}, sort_keys=True))
     return 0
 
-
 if __name__ == "__main__":
     sys.exit(main())
