@@ -145,5 +145,4 @@ def main():
     print(json.dumps({'frames':m['frames'],'fps':FPS,'seconds':m['frames']/FPS,
                       'size':SIZE,'score':str(a.out/'score.wav')}))
 
-
 if __name__ == '__main__':main()
