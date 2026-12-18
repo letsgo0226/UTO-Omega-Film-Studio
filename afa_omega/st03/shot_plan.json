@@ -1,0 +1,88 @@
+{
+  "project": "AFA-OMEGA-ST03-00",
+  "status": "proposed_director_review_only",
+  "title": "The Tide and the Luminous Seed",
+  "reference_video_sha256": "e1dfe3c410f0a10a1db843be1b8374ec934203b08d961ef163a98312fae596c0",
+  "existing_fps": 12,
+  "proposed_animation_fps": 24,
+  "duration_seconds": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "not_yet": [
+    "new_shots_rendered",
+    "professional_art_review",
+    "24fps_original_character_animation",
+    "festival_eligibility",
+    "sound_mix",
+    "publication_approval"
+  ],
+  "premise": "A small ocean spirit must decide whether to spend a dwindling current to aid a stranded luminous seed; care has value without guaranteed reward.",
+  "shots": [
+    {
+      "id": "S01",
+      "start_second": 0,
+      "end_second": 6,
+      "beat": "Ebb",
+      "composition": "Wide coastal establishing shot; ocean spirit surrounded by receding water and ample negative space.",
+      "acting": "Playful exploration breaks into stillness as a visible channel shrinks.",
+      "camera": "Gentle purpose-driven push toward isolated spirit.",
+      "sound": "Tide recedes underneath restrained original music.",
+      "review_question": "Without dialogue, is the water loss and spirit's vulnerability clear?"
+    },
+    {
+      "id": "S02",
+      "start_second": 6,
+      "end_second": 12,
+      "beat": "Discovery",
+      "composition": "Cut to close view of seed and exposed sand; spirit small and distant behind.",
+      "acting": "Seed light weakens; the distant spirit turns toward it.",
+      "camera": "Shift attention from retreating waterline to small seed.",
+      "sound": "One tentative original tone and widening environmental silence.",
+      "review_question": "Can viewers identify why the seed needs water rather than seeing a decorative lamp?"
+    },
+    {
+      "id": "S03",
+      "start_second": 12,
+      "end_second": 18,
+      "beat": "Hesitation",
+      "composition": "Spirit close-up with distant seed separated by negative space.",
+      "acting": "Eye tracks danger; tail recoils, pauses; body chooses to turn deliberately. Avoid static smile.",
+      "camera": "Hold still long enough to read a moral choice.",
+      "sound": "Deliberate rest instead of unearned triumph.",
+      "review_question": "Can viewers see indecision and the cost of action in silence?"
+    },
+    {
+      "id": "S04",
+      "start_second": 18,
+      "end_second": 24,
+      "beat": "Gift",
+      "composition": "Over-the-shoulder toward seed, showing one physically continuous stream of water.",
+      "acting": "Spirit exerts effort as current crosses dry ground.",
+      "camera": "Subtle horizontal follow of the stream.",
+      "sound": "Flow and restrained musical tension; no fanfare.",
+      "review_question": "Does the viewer understand what the creature gives up?"
+    },
+    {
+      "id": "S05",
+      "start_second": 24,
+      "end_second": 30,
+      "beat": "Open hope",
+      "composition": "Return to a new wide composition containing both the exhausted spirit and upright seed.",
+      "acting": "Spirit rests; seed survives this moment; future remains uncertain.",
+      "camera": "Slow settle with a readable final hold of at least one second.",
+      "sound": "Soft resolution retaining natural environment.",
+      "review_question": "Is the final hopeful beat earned, without promising miracles?"
+    }
+  ],
+  "approvals": {
+    "audience": "Ask at least two viewers to identify protagonist, obstacle, choice, and consequence without explanation; record divergent readings.",
+    "acting": "Human review of silhouette-only expressions and pauses.",
+    "cinematography": "Each planned change in framing must have a narrative reason.",
+    "sound": "Independent listen for expression, dynamics, original or properly licensed audio.",
+    "technical": "New 30-second/24fps treatment would require 720 authored frames; simple duplicate/interpolation is not animation polish.",
+    "finances": "No paid compute, subscriptions, workflows or publication without explicit approval.",
+    "release": "Human director approval, rights, festival rules and independent quality assessment remain outstanding."
+  }
+}
