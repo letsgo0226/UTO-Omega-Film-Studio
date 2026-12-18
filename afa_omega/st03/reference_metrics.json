@@ -1,0 +1,72 @@
+{
+  "status": "locally_measured_not_external_art_review",
+  "reference_mp4_sha256": "e1dfe3c410f0a10a1db843be1b8374ec934203b08d961ef163a98312fae596c0",
+  "source": "30-second local verified H264/AAC 1920x1080 MP4 from ST02-E",
+  "analysis": "FFmpeg gray area downsample to 320x180; per-frame 8-bit pixel MAD; FFmpeg decoded mono signed PCM 16kHz, per-6-second RMS normalized by 32768",
+  "video_frames": 360,
+  "fps": 12,
+  "segment_frames": 72,
+  "metrics_are_aesthetic_scores": false,
+  "segments": [
+    {
+      "index": 1,
+      "range": [
+        0,
+        71
+      ],
+      "mean_adjacent_frame_MAD": 0.25275,
+      "mean_luma": 52.738,
+      "audio_rms": 0.084847
+    },
+    {
+      "index": 2,
+      "range": [
+        72,
+        143
+      ],
+      "mean_adjacent_frame_MAD": 0.35651,
+      "mean_luma": 51.367,
+      "audio_rms": 0.088342,
+      "boundary_MAD": 0.50936
+    },
+    {
+      "index": 3,
+      "range": [
+        144,
+        215
+      ],
+      "mean_adjacent_frame_MAD": 0.34277,
+      "mean_luma": 50.375,
+      "audio_rms": 0.088349,
+      "boundary_MAD": 0.55896
+    },
+    {
+      "index": 4,
+      "range": [
+        216,
+        287
+      ],
+      "mean_adjacent_frame_MAD": 0.85078,
+      "mean_luma": 52.214,
+      "audio_rms": 0.088363,
+      "boundary_MAD": 0.26019
+    },
+    {
+      "index": 5,
+      "range": [
+        288,
+        359
+      ],
+      "mean_adjacent_frame_MAD": 0.84211,
+      "mean_luma": 57.803,
+      "audio_rms": 0.080165,
+      "boundary_MAD": 1.19873
+    }
+  ],
+  "qualifications": [
+    "A higher image difference is not better acting or narrative quality.",
+    "RMS is not perceived loudness or mixing quality.",
+    "The five timed six-second intervals were the existing procedural phase partitions, not five proven cinematic cuts.",
+    "No independent audience or professional evaluation performed."
+  ]
+}
