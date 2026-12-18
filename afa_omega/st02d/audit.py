@@ -43,9 +43,11 @@ def safe_read(path, limit):
     require(len(data) <= limit, 'file exceeds size bound: ' + path.name)
     return data
 
-def audit(folder, expected_manifest_sha, expected_renderer_sha, require_complete=False):
+def audit(folder, expected_manifest_sha, expected_renderer_sha, renderer_file, require_complete=False):
     require(isinstance(expected_manifest_sha, str) and SHA.fullmatch(expected_manifest_sha), 'invalid trusted manifest digest')
     require(isinstance(expected_renderer_sha, str) and SHA.fullmatch(expected_renderer_sha), 'invalid trusted renderer digest')
+    renderer_bytes = safe_read(Path(renderer_file), 256 * 1024)
+    require(digest(renderer_bytes) == expected_renderer_sha, 'renderer source bytes do not match reviewed digest')
     folder = Path(folder)
     require(folder.is_dir() and not folder.is_symlink(), 'invalid output directory')
     raw = safe_read(folder / 'manifest.json', MAX_JSON)
@@ -93,10 +95,11 @@ def main():
     p.add_argument('--out', type=Path, required=True)
     p.add_argument('--expected-manifest-sha256', required=True)
     p.add_argument('--expected-renderer-sha256', required=True)
+    p.add_argument('--renderer-file', type=Path, required=True)
     p.add_argument('--require-complete', action='store_true')
     a = p.parse_args()
     try:
-        result = audit(a.out, a.expected_manifest_sha256, a.expected_renderer_sha256, a.require_complete)
+        result = audit(a.out, a.expected_manifest_sha256, a.expected_renderer_sha256, a.renderer_file, a.require_complete)
         print(json.dumps(result, sort_keys=True))
         return 0
     except (AuditError, OSError, ValueError) as ex:
